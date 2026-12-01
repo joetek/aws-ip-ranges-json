@@ -325,6 +325,12 @@
             "network_border_group": "us-east-2"
         },
         {
+            "ip_prefix": "3.43.80.0\/25",
+            "region": "us-east-2",
+            "service": "CODEBUILD",
+            "network_border_group": "us-east-2"
+        },
+        {
             "ip_prefix": "52.15.247.208\/29",
             "region": "us-east-2",
             "service": "CODEBUILD",
