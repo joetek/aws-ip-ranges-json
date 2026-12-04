@@ -991,6 +991,12 @@
             "network_border_group": "us-west-1"
         },
         {
+            "ip_prefix": "3.45.144.0\/20",
+            "region": "sa-west-1",
+            "service": "EC2",
+            "network_border_group": "sa-west-1"
+        },
+        {
             "ip_prefix": "46.51.192.0\/20",
             "region": "eu-west-1",
             "service": "EC2",
