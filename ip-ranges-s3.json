@@ -619,6 +619,12 @@
             "network_border_group": "me-central-1"
         },
         {
+            "ip_prefix": "16.15.140.0\/22",
+            "region": "us-east-2",
+            "service": "S3",
+            "network_border_group": "us-east-2"
+        },
+        {
             "ip_prefix": "52.95.140.0\/23",
             "region": "eu-central-2",
             "service": "S3",
@@ -1465,6 +1471,12 @@
             "network_border_group": "mx-central-1"
         },
         {
+            "ip_prefix": "16.15.136.0\/22",
+            "region": "us-east-2",
+            "service": "S3",
+            "network_border_group": "us-east-2"
+        },
+        {
             "ip_prefix": "76.223.98.0\/24",
             "region": "GLOBAL",
             "service": "S3",
@@ -1721,6 +1733,12 @@
             "region": "il-central-1",
             "service": "S3",
             "network_border_group": "il-central-1"
+        },
+        {
+            "ip_prefix": "16.15.144.0\/22",
+            "region": "us-east-2",
+            "service": "S3",
+            "network_border_group": "us-east-2"
         },
         {
             "ip_prefix": "3.5.148.0\/22",
