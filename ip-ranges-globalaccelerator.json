@@ -475,6 +475,12 @@
             "network_border_group": "ap-southeast-1"
         },
         {
+            "ip_prefix": "35.34.107.0\/24",
+            "region": "eu-west-1",
+            "service": "GLOBALACCELERATOR",
+            "network_border_group": "eu-west-1"
+        },
+        {
             "ip_prefix": "93.77.128.0\/19",
             "region": "GLOBAL",
             "service": "GLOBALACCELERATOR",
@@ -737,6 +743,12 @@
             "region": "us-east-1",
             "service": "GLOBALACCELERATOR",
             "network_border_group": "us-east-1"
+        },
+        {
+            "ip_prefix": "35.34.108.0\/24",
+            "region": "eu-west-1",
+            "service": "GLOBALACCELERATOR",
+            "network_border_group": "eu-west-1"
         },
         {
             "ip_prefix": "3.33.128.0\/17",
