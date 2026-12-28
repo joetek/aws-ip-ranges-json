@@ -13929,6 +13929,12 @@
             "network_border_group": "eu-west-2"
         },
         {
+            "ipv6_prefix": "2001:3fc7:f600::\/40",
+            "region": "eusc-de-east-1",
+            "service": "EC2",
+            "network_border_group": "eusc-de-east-1"
+        },
+        {
             "ipv6_prefix": "2406:daeb:4000::\/40",
             "region": "ap-northeast-1",
             "service": "EC2",
@@ -14587,6 +14593,12 @@
             "region": "eu-central-1",
             "service": "EC2",
             "network_border_group": "eu-central-1"
+        },
+        {
+            "ipv6_prefix": "2001:3fc7:f200::\/40",
+            "region": "eusc-de-east-1",
+            "service": "EC2",
+            "network_border_group": "eusc-de-east-1"
         },
         {
             "ipv6_prefix": "2404:c2c0:f300::\/40",
